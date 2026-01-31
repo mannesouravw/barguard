@@ -1,0 +1,5 @@
+{
+  "name": "BarGuard",
+  "description": "A high-contrast, offline-first theft detection web app for bars and restaurants using visual stock auditing.",
+  "requestFramePermissions": []
+}
